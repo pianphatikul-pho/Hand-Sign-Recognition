@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+
+# Downloaded / generated (recreate with the setup steps in README)
+datasets/
+models/
+data/
+
+# App output
+output.txt
+.DS_Store
